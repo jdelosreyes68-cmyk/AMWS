@@ -1,0 +1,1 @@
+Syntax validation and basic test scaffold included. Full interactive validation requires running Streamlit with the survey file and reviewing all pages.
